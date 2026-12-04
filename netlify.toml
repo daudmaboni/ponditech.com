@@ -2,3 +2,17 @@
 [build]
   publish = "."
   command = ""
+
+# DAUDICREATES stories page (Story za Vijiti), served at ponditech.com/daudicreates.
+# The page itself lives in the "daudicreates" Netlify project; this proxies to it.
+[[redirects]]
+  from = "/daudicreates"
+  to = "https://daudicreates.netlify.app/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/daudicreates/*"
+  to = "https://daudicreates.netlify.app/:splat"
+  status = 200
+  force = true
