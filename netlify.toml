@@ -3,16 +3,16 @@
   publish = "."
   command = ""
 
-# DAUDICREATES stories page (Story za Vijiti), served at ponditech.com/daudicreates.
-# The page itself lives in the "daudicreates" Netlify project; this proxies to it.
+# Daudi Creates stories page moved to daudimaboni.com/daudicreates (Dec 2026).
+# Old ponditech.com/daudicreates links redirect there permanently.
 [[redirects]]
   from = "/daudicreates"
-  to = "https://daudicreates.netlify.app/"
-  status = 200
+  to = "https://daudimaboni.com/daudicreates"
+  status = 301
   force = true
 
 [[redirects]]
   from = "/daudicreates/*"
-  to = "https://daudicreates.netlify.app/:splat"
-  status = 200
+  to = "https://daudimaboni.com/daudicreates/:splat"
+  status = 301
   force = true
